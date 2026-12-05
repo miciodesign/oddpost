@@ -5,7 +5,7 @@ slug: great-loop-record-11-giorni-gommone-white-lightning-kentucky
 summary: Il Great Loop è un anello navigabile di circa 9.650 chilometri che gira attorno alla metà orientale degli Stati Uniti, tra fiumi, canali, Grandi Laghi, Atlantico e Golfo. Di solito si fa in un anno. Marc Crutcher e Dustin Kidd l'hanno chiuso in 11 giorni, 21 ore e 51 minuti su un gommone da otto metri, ed è un Guinness World Record.
 tema: record
 seo_title: Great Loop in 11 giorni: il record del gommone White Lightning
-meta_description: Marc Crutcher e Dustin Kidd hanno chiuso il Great Loop, 9.650 km di acque attorno agli Stati Uniti orientali, in 11 giorni e 21 ore su un gommone: Guinness World Record.
+meta_description: Marc Crutcher e Dustin Kidd hanno chiuso il Great Loop, 9.650 km attorno agli Stati Uniti orientali, in 11 giorni e 21 ore su un gommone: Guinness World Record.
 in_breve_dove: Dalla diga del Kentucky sul fiume Tennessee, tutt'intorno agli Stati Uniti orientali e ritorno
 in_breve_cosa: Due amici hanno completato il Great Loop in 11 giorni, 21 ore e 51 minuti, record Guinness
 in_breve_perche: L'anello si fa normalmente in un anno, e loro lo hanno chiuso su un gommone di otto metri, a turni, anche di notte

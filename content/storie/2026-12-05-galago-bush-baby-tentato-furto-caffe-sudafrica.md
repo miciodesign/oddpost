@@ -5,7 +5,7 @@ slug: galago-bush-baby-tentato-furto-caffe-emalahleni-sudafrica
 summary: All'alba di martedì le telecamere di un centro commerciale di eMalahleni hanno ripreso una figura che saltava su e giù davanti alla vetrina di un caffè portoghese. Era un galago, il piccolo primate notturno con gli occhi enormi. La società di vigilanza ha diffuso un comunicato in piena regola: nessun danno alla vetrina, sospetto in fuga, ricerche in corso.
 tema: animali
 seo_title: Galago filmato mentre tenta di entrare in un caffè a eMalahleni
-meta_description: Un galago (bush baby) filmato al Crescent Centre di eMalahleni, Sudafrica, mentre saltava contro la vetrina del BemBom Café: la vigilanza lo ha segnalato come tentato furto.
+meta_description: Un galago (bush baby) filmato al Crescent Centre di eMalahleni, Sudafrica, mentre saltava contro la vetrina del BemBom Café: per la vigilanza, tentato furto.
 in_breve_dove: Crescent Centre, quartiere ModelPark di eMalahleni, Sudafrica
 in_breve_cosa: Un galago è stato filmato all'alba mentre saltava contro la vetrina di un caffè, come per entrare
 in_breve_perche: La società di vigilanza lo ha trattato come un tentato furto, con tanto di comunicato: «nessun danno alla vetrina»

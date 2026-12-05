@@ -5,7 +5,7 @@ slug: pocket-obscura-fotocamera-piu-piccola-mondo-luke-fazekas
 summary: Si chiama Pocket Obscura, misura meno di due centimetri e mezzo per lato ed è la fotocamera a pellicola più piccola del mondo secondo il Guinness World Records. L'ha disegnata e stampata in 3D un insegnante di arte di 40 anni, dopo una quarantina di prototipi. Non ha obiettivo, non ha mirino e si carica con pezzetti di carta fotografica tagliati a mano.
 tema: record
 seo_title: Pocket Obscura: la fotocamera a pellicola più piccola del mondo
-meta_description: La Pocket Obscura di Luke Fazekas, insegnante di Melbourne, è la fotocamera a pellicola più piccola del mondo per il Guinness: 2,48 cm di lato, a foro stenopeico.
+meta_description: La Pocket Obscura di Luke Fazekas, insegnante di Melbourne, è la fotocamera a pellicola più piccola del mondo per il Guinness: 2,48 cm, a foro stenopeico.
 in_breve_dove: Melbourne, Australia
 in_breve_cosa: Un insegnante ha costruito una fotocamera a pellicola di 2,48 centimetri di lato, certificata dal Guinness World Records
 in_breve_perche: Sta su un'unghia, non ha né lente né mirino, eppure fotografa: la prova ufficiale è una grattugia per il formaggio

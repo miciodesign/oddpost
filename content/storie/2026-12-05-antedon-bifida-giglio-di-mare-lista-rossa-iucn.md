@@ -5,7 +5,7 @@ slug: antedon-bifida-giglio-di-mare-lista-rossa-iucn-plymouth
 summary: Il giglio di mare rosato, Antedon bifida, è un crinoide: un gruppo di animali che esiste da quasi 500 milioni di anni e che non era mai stato valutato dalla Lista Rossa IUCN. L'Università di Plymouth lo ha fatto per la prima volta. Verdetto: «rischio minimo», ma in alcune zone le sue praterie da 1.500 esemplari al metro quadro stanno sparendo senza che nessuno sappia perché.
 tema: scienza
 seo_title: Antedon bifida, il primo crinoide nella Lista Rossa IUCN
-meta_description: Il giglio di mare Antedon bifida è il primo crinoide nella Lista Rossa IUCN, valutato dall'Università di Plymouth: Least Concern, ma alcune popolazioni crollano senza spiegazione.
+meta_description: Il giglio di mare Antedon bifida è il primo crinoide nella Lista Rossa IUCN, valutato dall'Università di Plymouth: Least Concern, ma alcune popolazioni crollano.
 in_breve_dove: Coste dell'Europa nord-occidentale, dalla riva fino a 450 metri di profondità
 in_breve_cosa: Il giglio di mare Antedon bifida è il primo crinoide mai inserito nella Lista Rossa IUCN
 in_breve_perche: Il suo gruppo esiste da quasi 500 milioni di anni e nessuno ne aveva mai valutato una specie; intanto, in alcune zone, le sue praterie stanno sparendo
