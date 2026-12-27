@@ -211,9 +211,15 @@ def build() -> None:
         articles=articles, by_rubrica=by_rubrica,
         in_evidenza=in_evidenza, oggetti_vetrina=oggetti_vetrina, title=None))
 
-    # Elenco di tutti gli articoli, per il pulsante "Sorprendimi"
+    # Elenco di tutti gli articoli, per "Sorprendimi" e per la ricerca
     write(OUT / "static" / "articoli.json", json.dumps(
-        [{"url": a["url"], "title": a["title"]} for a in articles], ensure_ascii=False))
+        [{
+            "url": a["url"],
+            "title": a["title"],
+            "tema": a["tema"]["name"],
+            "rubrica": a["rubrica"]["name"],
+            "excerpt": a.get("meta_description", ""),
+        } for a in articles], ensure_ascii=False))
 
     # Rubriche
     for slug, rub in RUBRICHE.items():

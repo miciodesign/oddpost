@@ -38,8 +38,16 @@
     <a href="/tema/{{ t.slug }}/"{% if request_tema is defined and request_tema == t.slug %} aria-current="page"{% endif %}>{{ t.name }}</a>
     {% endfor %}
     <button type="button" id="sorprendimi" class="sorprendimi">🎲 Sorprendimi</button>
+    <button type="button" id="cerca-btn" class="cerca-btn" aria-label="Cerca" aria-expanded="false" aria-controls="cerca-box">🔍 Cerca</button>
   </nav>
 </header>
+
+<div id="cerca-box" class="cerca-box" hidden>
+  <div class="cerca-box-inner">
+    <input type="search" id="cerca-input" placeholder="Cerca una storia..." autocomplete="off">
+    <ul id="cerca-risultati" class="cerca-risultati"></ul>
+  </div>
+</div>
 
 <main id="main" class="page">
 {% block content %}{% endblock %}
@@ -71,6 +79,83 @@
       var others = list.filter(function (a) { return a.url !== here; });
       if (!others.length) return;
       location.href = others[Math.floor(Math.random() * others.length)].url;
+    });
+  });
+})();
+
+(function () {
+  var toggle = document.getElementById('cerca-btn');
+  var box = document.getElementById('cerca-box');
+  var input = document.getElementById('cerca-input');
+  var risultati = document.getElementById('cerca-risultati');
+  if (!toggle || !box || !input || !risultati) return;
+
+  var articoli = null;
+  function carica() {
+    if (articoli) return Promise.resolve(articoli);
+    return fetch('/static/articoli.json').then(function (r) { return r.json(); }).then(function (list) {
+      articoli = list;
+      return list;
+    });
+  }
+
+  toggle.addEventListener('click', function () {
+    var apri = box.hidden;
+    box.hidden = !apri;
+    toggle.setAttribute('aria-expanded', String(apri));
+    if (apri) {
+      carica();
+      input.value = '';
+      risultati.innerHTML = '';
+      setTimeout(function () { input.focus(); }, 0);
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !box.hidden) {
+      box.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!box.hidden && !box.contains(e.target) && e.target !== toggle) {
+      box.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  function normalizza(s) {
+    return (s || '').toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  input.addEventListener('input', function () {
+    var q = normalizza(input.value.trim());
+    risultati.innerHTML = '';
+    if (q.length < 2 || !articoli) return;
+    var match = articoli.filter(function (a) {
+      return normalizza(a.title).indexOf(q) !== -1 ||
+             normalizza(a.excerpt).indexOf(q) !== -1 ||
+             normalizza(a.tema).indexOf(q) !== -1 ||
+             normalizza(a.rubrica).indexOf(q) !== -1;
+    }).slice(0, 8);
+    if (!match.length) {
+      var vuoto = document.createElement('li');
+      vuoto.className = 'cerca-vuoto';
+      vuoto.textContent = 'Nessuna storia trovata.';
+      risultati.appendChild(vuoto);
+      return;
+    }
+    match.forEach(function (a) {
+      var li = document.createElement('li');
+      var link = document.createElement('a');
+      link.href = a.url;
+      link.innerHTML = '<span class="cerca-titolo"></span><span class="cerca-tema"></span>';
+      link.querySelector('.cerca-titolo').textContent = a.title;
+      link.querySelector('.cerca-tema').textContent = a.tema;
+      li.appendChild(link);
+      risultati.appendChild(li);
     });
   });
 })();
